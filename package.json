@@ -1,0 +1,18 @@
+{
+  "name": "tmango",
+  "version": "1.0.0",
+  "description": "Box breathing in your terminal 🥭",
+  "main": "index.js",
+  "bin": {
+    "tmango": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "breathing",
+    "mindfulness",
+    "cli"
+  ],
+  "license": "MIT"
+}
