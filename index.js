@@ -20,7 +20,7 @@ if (args.includes('--help') || args.includes('-h')) {
     '',
     '  tmango 🥭 — box breathing in your terminal',
     '',
-    '  Usage: mango [options]',
+    '  Usage: tmango [options]',
     '',
     '  Options:',
     '    -t, --time <seconds>  Interval per phase in seconds (default: 4)',
