@@ -4,6 +4,8 @@
 
 [Box breathing](https://www.webmd.com/balance/what-is-box-breathing) in your terminal. Mango included. 🥭
 
+<img src="demo.gif" />
+
 ### Use
 
 ```sh
